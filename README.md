@@ -6,6 +6,8 @@
 
 Entry for the Make.fun bounty: https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b
 
+https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b
+
 `main.ts` writes one short DIY perfume recipe (795 chars) to
 `entry.txt` in `MAKEFUN_OUTPUT_DIR` (fallback `/output`): a 30g, 20%
 EdP inspired-by blend built only from the public notes of La Vie Est
